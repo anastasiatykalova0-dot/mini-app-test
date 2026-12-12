@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Цветовая последовательность</title>
+  <meta name="theme-color" content="#0f172a">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Мини-игра
+      </div>
+      <div class="timer" id="timer" aria-label="Время">0.0 с</div>
+    </header>
+
+    <main class="card">
+      <h1>Повтори порядок</h1>
+      <p class="hint">Нажимай кнопки в правильном порядке:</p>
+
+      <ol class="sequence" id="sequence" aria-label="Порядок цветов"></ol>
+
+      <div class="board" id="board" role="group" aria-label="Цветные кнопки"></div>
+
+      <p class="status" id="status" role="status" aria-live="polite">
+        Начни с красной кнопки
+      </p>
+
+      <button class="restart" id="restart" type="button">↻ Начать заново</button>
+    </main>
+
+    <footer class="footer">
+      <span>Красный → Синий → Оранжевый → Розовый</span>
+      <span id="best" class="best"></span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
